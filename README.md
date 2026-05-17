@@ -7,11 +7,11 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=a+developer+who+makes+her+own+" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=570&lines=A+backend+developer+who+builds+her+own+services.+" alt="Typing SVG" />
   </a>
 </div>
 
-<h3 align="center">Languages and Tools:</h3>
+<h3 align="center">🚀 Tech Stack 🚀</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js" height="60"/>
   <img src="https://skillicons.dev/icons?i=python" height="60"/>
